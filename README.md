@@ -1,12 +1,12 @@
-# Laundry Wallah / Laundry Mart – TuteDude Task 2
+# Laundry Wallah – TuteDude Task 2
 
 ## Project Description
 
-Laundry Wallah / Laundry Mart is a simple, static single-page website built using pure HTML5 as part of **TuteDude Task 2**. It presents a neighborhood laundry service, showcasing an overview of the business, available services, a structured price list, a booking form, and contact information.
+Laundry Wallah is a simple, static single-page website built using pure HTML5 as part of **TuteDude Task 2**. It presents a neighborhood laundry service, showcasing an overview of the business, available services, a structured price list, a booking form, and contact information.
 
 ## Project Objective
 
-The objective of this project is to practice building a well-structured webpage using core HTML5 elements—such as headings, paragraphs, images, lists, tables, forms, and links—without using CSS or JavaScript.
+The objective of this project is to practice building a well-structured webpage using core HTML5 elements—such as headings, paragraphs, images, lists, tables, forms.
 
 ## Features
 
@@ -50,4 +50,4 @@ Laundry-Wallah/
 
 ## Author
 
-Sam
+Samendra Bankar
